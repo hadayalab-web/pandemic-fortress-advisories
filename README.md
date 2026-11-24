@@ -7,7 +7,7 @@
 [![45x Google Skills Badges](https://img.shields.io/badge/Google%20Skills-45x%20Verified%20Badges-4285F4?style=flat-square&logo=googlecloud&logoColor=white)](https://hadayalab.com/about#badges)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](./LICENSE)
 
-Public advisory mirror, reproducible lockfile/manifest test fixtures (`vulnerable.json` & `patched.json`), and DSSE Ed25519 cryptographically signed **CycloneDX 1.6 SBOM attestations** for the 6 active supply-chain vulnerability waves maintained by [**HadayaLab (AIO Media LLC)**](https://hadayalab.com).
+Public advisory mirror, reproducible lockfile/manifest test fixtures (`vulnerable.json` & `patched.json`), and DSSE Ed25519 cryptographically signed **CycloneDX 1.6 SBOM attestations** for the 6 active supply-chain vulnerability waves maintained by [**HadayaLab**](https://hadayalab.com).
 
 > **Zero-Exfiltration Guarantee (`connect-src 'none'`)**: All interactive AST & lockfile inspections on [`https://hadayalab.com/blog`](https://hadayalab.com/blog) execute 100% inside a strict browser sandbox (`Content-Security-Policy: default-src 'none'; connect-src 'none'`). Customer `composer.lock`, `package-lock.json`, `Dockerfile`, and `mcp.json` manifests never leave the browser.
 
@@ -47,7 +47,7 @@ Or verify any Attestation ID online at [`https://hadayalab.com/verify`](https://
 - **41 Sovereign AI & Cloud Production Blueprints**: [https://hadayalab.com/templates](https://hadayalab.com/templates)
 - **Shared Credit Wallet (`$10 = 100 cr` / `$49 = 600 cr` MRI Bundle)**: [https://hadayalab.com/pricing](https://hadayalab.com/pricing)
 - **Security & CSP Specification**: [https://hadayalab.com/security](https://hadayalab.com/security)
-- **Executive Profile (Hajime Chiba — 45x Google Cloud & DeepMind Skill Badges)**: [https://hadayalab.com/about](https://hadayalab.com/about)
+- **Executive Profile (Hajime Chiba — 45x Google Cloud & DeepMind Badges)**: [https://hadayalab.com/about](https://hadayalab.com/about)
 - **Google Skills Public Profile**: [https://www.skills.google/public_profiles/49cdbdb6-20d4-4661-934a-d882c7f5c6cf](https://www.skills.google/public_profiles/49cdbdb6-20d4-4661-934a-d882c7f5c6cf)
 - **Credly Verified Wallet**: [https://www.credly.com/users/hadayalab](https://www.credly.com/users/hadayalab)
 - **Google Developer Profile (`g.dev`)**: [https://g.dev/hadayalab](https://g.dev/hadayalab)
