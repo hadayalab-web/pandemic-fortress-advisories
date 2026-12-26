@@ -2,20 +2,20 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:f942db04-1177-41a0-a738-669ec79d891d",
-  "version": 2,
+  "version": 1,
   "metadata": {
-    "timestamp": "2026-11-15T12:00:00+09:00",
+    "timestamp": "2026-12-26T00:00:00Z",
     "tools": {
       "components": [
         {
           "type": "application",
           "author": "HadayaLab",
-          "name": "Sovereign Supply-Chain Attestation Engine",
-          "version": "15.9.0",
+          "name": "HadayaLab Supply-Chain Attestation Engine",
+          "version": "17.0.0",
           "externalReferences": [
             {
               "type": "website",
-              "url": "https://hadayalab.com/security"
+              "url": "https://hadayalab.com/evaluation/"
             }
           ]
         }
@@ -42,19 +42,19 @@
       },
       {
         "name": "hadayalab:valid_from",
-        "value": "2026-11-15"
+        "value": "2026-12-26"
       },
       {
         "name": "hadayalab:valid_until",
-        "value": "2026-12-31"
+        "value": "2027-12-26"
       },
       {
         "name": "hadayalab:auditor_authority",
-        "value": "45x Google Cloud & DeepMind Skill Badges"
+        "value": "45 Google Cloud & DeepMind Skill Badges"
       },
       {
         "name": "hadayalab:verification_url",
-        "value": "https://hadayalab.com/verify?id=HL-2026-005"
+        "value": "https://hadayalab.com/verify/?id=PAIN-2026-005"
       }
     ]
   },
@@ -85,11 +85,9 @@
       "ratings": [
         {
           "source": {
-            "name": "HadayaLab Sovereign Engine"
+            "name": "HadayaLab Assessment"
           },
-          "score": 9.5,
-          "severity": "critical",
-          "method": "CVSSv31"
+          "severity": "high"
         }
       ],
       "analysis": {
@@ -109,12 +107,12 @@
   ],
   "signature": {
     "algorithm": "Ed25519",
-    "keyId": "hadayalab-attest-2026-ed25519-k1",
+    "keyId": "hadayalab-attest-2026-ed25519-k2",
     "publicKey": {
       "kty": "OKP",
       "crv": "Ed25519",
-      "x": "nV4M1AVcxd3xieTvSXTiRAupKYbukg2V4IwXYaZ7o9Q"
+      "x": "PXFDVsuxmyGeCctrH1aiIM-KnGHnA6VvIZxcTrzEbVo"
     },
-    "value": "0cqxzKdyk6AuEVkwodHPASCGUdj21eMTUZkw/0kCwzswO0rP5feYwWfxJgGthjzlMUQ7NZL2wYTc8VYviqEUBg=="
+    "value": "E0bGf6KVreJnFgxdDX48w0ksRWE04JWSZLLd5M3QyepMnodnABJWK8827iYKfle4wjvxoNM7L7LlX2vh9dDsAg=="
   }
 }

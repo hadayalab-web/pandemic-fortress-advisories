@@ -8,9 +8,9 @@ import path from "path";
 import crypto from "crypto";
 
 const jwks = JSON.parse(fs.readFileSync(path.join(".well-known", "hadayalab-attestation-keys.json"), "utf8"));
-const jwk = jwks.keys.find((k) => k.kid === "hadayalab-attest-2026-ed25519-k1");
+const jwk = jwks.keys.find((k) => k.kid === "hadayalab-attest-2026-ed25519-k2");
 if (!jwk) {
-  console.error("[FAIL] Public key hadayalab-attest-2026-ed25519-k1 not found in JWKS");
+  console.error("[FAIL] Public key hadayalab-attest-2026-ed25519-k2 not found in JWKS");
   process.exit(1);
 }
 const pubKey = crypto.createPublicKey({ key: jwk, format: "jwk" });
@@ -43,7 +43,7 @@ for (const f of files) {
   const sbom = JSON.parse(fs.readFileSync(path.join("sbom", f), "utf8"));
   const ok = crypto.verify(null, getSbomPAE(sbom), pubKey, Buffer.from(sbom.signature.value, "base64"));
   console.log(
-    `[${ok ? "PASS" : "FAIL"}] ${f} (serial=${sbom.serialNumber}, keyId=${sbom.signature.keyId}) -> https://hadayalab.com/verify`
+    `[${ok ? "PASS" : "FAIL"}] ${f} (serial=${sbom.serialNumber}, keyId=${sbom.signature.keyId}) -> https://hadayalab.com/verify/`
   );
   if (!ok) process.exit(1);
 }
