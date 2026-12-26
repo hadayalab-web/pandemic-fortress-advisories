@@ -92,10 +92,8 @@
       ],
       "analysis": {
         "state": "resolved",
-        "justification": "protected_by_mitigating_control",
         "response": [
-          "will_not_fix",
-          "mitigation_implemented"
+          "workaround_available"
         ]
       },
       "affects": [
@@ -113,6 +111,6 @@
       "crv": "Ed25519",
       "x": "PXFDVsuxmyGeCctrH1aiIM-KnGHnA6VvIZxcTrzEbVo"
     },
-    "value": "wjO571ZNNiDS6ORGDumwFfari9tcI/nYvAN2DKQyBP/P54t923sjr1G2iTygatASbw12RL0ADS9RirRAbxg4Aw=="
+    "value": "YBPsveSET/n4dqwRzWLRPwUrEA4ugBMlPHFETJZTdykS5CjJMzVSLVKFvTovkBsC8gdbE922s8jSaOiD82I3BA=="
   }
 }
